@@ -1,0 +1,20 @@
+{
+  "name": "aia-link",
+  "version": "1.0.0",
+  "description": "Connect any two apps with a URL, a one-time code and an approval. Signed webhooks without copying secrets. Zero dependencies.",
+  "type": "module",
+  "exports": { ".": { "types": "./src/aia-link.d.ts", "default": "./src/aia-link.mjs" } },
+  "types": "./src/aia-link.d.ts",
+  "bin": { "aia-link-check": "bin/aia-link-check.mjs" },
+  "files": ["src", "bin", "docs"],
+  "scripts": {
+    "demo": "node examples/two-apps.mjs",
+    "test": "node --test test/aia-link.test.mjs test/checker.test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/Basiln7/AIA-link.git" },
+  "homepage": "https://github.com/Basiln7/AIA-link#readme",
+  "bugs": "https://github.com/Basiln7/AIA-link/issues",
+  "keywords": ["webhooks", "integration", "connect", "standard-webhooks", "pairing-code", "approval", "hmac", "zero-dependency", "nodejs"],
+  "license": "MIT"
+}
